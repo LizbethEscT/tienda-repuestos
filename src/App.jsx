@@ -9,7 +9,7 @@ function App() {
   return (
     <>
       <div>
-      <h1>Tienda de Repuesto de Autos: Silva Saquiray Mario</h1>
+      <h1>Tienda de Repuesto de Autos: Keiko Lizbeth Escobedo Tantapoma</h1>
     </div>
     </>
   )
